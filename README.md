@@ -45,4 +45,5 @@ and add this test to `test/checkout.test.js`: 12334
   });
 ```
 
+#3: test issue link
 Commit message: `STRY0010007: fix VAT rounding on checkout total`
