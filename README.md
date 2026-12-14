@@ -46,3 +46,4 @@ and add this test to `test/checkout.test.js`: 12334
 ```
 
 
+test auto-reject
