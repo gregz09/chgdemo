@@ -1,5 +1,5 @@
 // Checkout calculations for the demo web app.
-// Prices are in PLN; standard Polish VAT rate is 23%.
+// Prices are in PLN; standard Polish VAT rate is 23% new comment
 
 const VAT_RATE = 0.23;
 
