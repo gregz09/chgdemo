@@ -16,4 +16,8 @@ describe('checkout', () => {
   test('empty basket costs nothing', () => {
     expect(grossTotal([])).toBe(0);
   });
+
+  test('VAT is rounded, not truncated', () => {
+    expect(grossTotal([{ price: 19.99, qty: 1 }])).toBe(24.59);
+  });
 });
